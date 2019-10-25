@@ -83,7 +83,6 @@ Gardener provisioned Kubernetes cluster deployed in Google Cloud.
 
 ## **Test Configurations**
 
-
  - Concurrent Push configured  initially with 30 and Reduced further to
    10 due to high startup and Push times.
  - Basic HA configurations for the CF Control plane components and
@@ -103,9 +102,15 @@ Gardener provisioned Kubernetes cluster deployed in Google Cloud.
  ![DopplerUnevenLoad](https://github.com/KesavanKing/Eirini-results/blob/v1.0/DopplersUnevenLoad.png?raw=true)
  - Further applying workarounds like manual restarts and scaling of Doppler, api-group pods and restarting blobstore resulted in successful cf push of applications for a short while, but further application deployments resulted with the same errors.  Rather at the same time cf scale <appname> -i <instancecount> worked perfectly.
 
-## **Metrics**
+## **Average Push, Start, Accessing Route and Delete Times**
+
+During the load tests, We tried to push the sample Dora applications in parallel to observe the CF Push time,  Initial Application starting time, Time taken to access the route of deployed application and Application Deletion Time. 
+Below observations are in average ignoring the peaks and in seconds.
+![Push Time Metrics](https://github.com/KesavanKing/Eirini-results/blob/v1.0/PushandStartTime.png?raw=true)
+
+## CF Control Plane Metrics
 
 ![enter image description here](https://github.com/KesavanKing/Eirini-results/blob/v1.0/EiriniTestsMetrics.png?raw=true)
 
-## ** Average Push,Start,Accessing Route and Delete Times**
+
 
