@@ -101,8 +101,9 @@ Gardener provisioned Kubernetes cluster deployed in Google Cloud.
  - We could observe the load is unevenly distributed to the dopplers, though we have 4 dopplers deployed, its been processed or handled by only one - [Issue-eirini 114](https://github.com/cloudfoundry-incubator/eirini-release/issues/114) 
 
  ![DopplerUnevenLoad](https://github.com/KesavanKing/Eirini-results/blob/v1.0/DopplersUnevenLoad.png?raw=true)
- - Further applying workarounds like manual restarts and scaling of Doppler, api-group pods and restarting blobstore resulted in successful cf push of applications for a short while, but further application deployments resulted with the same errors.  Rather at the same time `cf scale <appname> -i <instancecount>` worked perfectly.
+ - Further applying workarounds like manual restarts(observed in the below metrics) and scaling of Doppler, api-group pods and restarting blobstore resulted in successful cf push of applications for a short while, but further application deployments resulted with the same errors.Rather at the same time `cf scale <appname> -i <instancecount>` worked perfectly.
 
+![pod sts counts](https://github.com/KesavanKing/Eirini-results/blob/v1.0/PodVs%20Statefulsets.png?raw=true)
 ## **Average Push, Start, Accessing Route and Delete Times**
 
 During the load tests, We tried to push the sample Dora applications in parallel to observe the CF Push time,  Initial Application starting time, Time taken to access the route of deployed application and Application Deletion Time. 
