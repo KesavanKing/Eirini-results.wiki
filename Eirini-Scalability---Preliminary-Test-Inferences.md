@@ -1,4 +1,3 @@
-## Eirini Scalability - Preliminary Test Inferences
 
 ## **Purpose**
 
